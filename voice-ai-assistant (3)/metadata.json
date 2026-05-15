@@ -1,0 +1,8 @@
+{
+  "name": "Student Assistant",
+  "description": "A voice-activated AI student assistant for the Applied College.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
